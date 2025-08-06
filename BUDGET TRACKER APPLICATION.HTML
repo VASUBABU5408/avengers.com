@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Budget Tracker</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Tracker</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="documentation.html">Documentation</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="summary-panel">
+            <div class="balance-card">
+                <h3>Total Balance</h3>
+                <p id="total-balance">$25.00</p>
+            </div>
+            <div class="income-expense-card">
+                <div class="income">
+                    <h4>Income</h4>
+                    <p id="total-income">$20.00</p>
+                </div>
+                <div class="expense">
+                    <h4>Expenses</h4>
+                    <p id="total-expense">$40.00</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="transaction-form-section">
+            <h2>Add New Transaction</h2>
+            <form id="transaction-form">
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <input type="text" id="description" placeholder="Enter description..." required>
+                </div>
+                <div class="form-group">
+                    <label for="amount">Amount</label>
+                    <input type="number" id="amount" placeholder="Enter amount..." required>
+                </div>
+                <div class="form-group">
+                    <label for="type">Type</label>
+                    <select id="type">
+                        <option value="income">Income</option>
+                        <option value="expense">Expense</option>
+                    </select>
+                </div>
+                <button type="submit">Add Transaction</button>
+            </form>
+        </section>
+
+        <section class="transaction-history-section">
+            <h2>Transaction History</h2>
+            <ul id="transaction-list">
+                </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 TechPhile.ai. Submitted to GV R & S College of Engineering & Technology.</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation - Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Budget Tracker</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Tracker</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="documentation.html">Documentation</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Project Documentation</h2>
+        <p>This project is a static website created for the **Budget Tracker** application, developed by TechPhile.ai. The website is built using **HTML** for the content and structure, and **CSS** for all styling and layout.</p>
+
+        <h3>Core Features</h3>
+        <ul>
+            <li>**Summary Panel**: Displays the total balance, income, and expenses.</li>
+            <li>**Transaction Form**: A user-friendly form to add new financial entries.</li>
+            <li>**Transaction History**: A list of all transactions, color-coded for clarity (green for income, red for expenses).</li>
+        </ul>
+
+        <h3>Design Philosophy</h3>
+        <p>The design prioritizes clarity and usability. We used contrasting colors for financial data to make it easy to read at a glance. Form fields are aligned neatly for a clean user experience, and the transaction history is structured like a table for easy comprehension.</p>
+        
+        <h3>Languages Used</h3>
+        <p>The project exclusively uses HTML and CSS, showcasing a strong foundation in core web technologies.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 TechPhile.ai. Submitted to GV R & S College of Engineering & Technology.</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Budget Tracker</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Tracker</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="documentation.html">Documentation</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+            <h3>Is this a functional application?</h3>
+            <p>This version is a static website, meaning the transactions won't be saved. It's a design and front-end demonstration for a hackathon. A full-fledged version would require JavaScript for dynamic functionality and a back-end for data persistence.</p>
+        </div>
+        <div class="faq-item">
+            <h3>How do I use the Budget Tracker?</h3>
+            <p>Simply use the form on the main "Tracker" page to add your income and expenses. The display will update to show your total balance and a summary of your financial data.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Can I add more transaction types?</h3>
+            <p>In this static version, only 'Income' and 'Expense' are available. A more advanced version could easily be expanded to include more categories like 'Savings,' 'Investment,' and more.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 TechPhile.ai. Submitted to GV R & S College of Engineering & Technology.</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Budget Tracker</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Tracker</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="documentation.html">Documentation</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Contact Us</h2>
+        <p>For any questions or feedback regarding the Budget Tracker project, please feel free to reach out to us at TechPhile.ai.</p>
+        <address>
+            Email: <a href="mailto:info@techphile.ai">info@techphile.ai</a><br>
+            Project Team: TechPhile.ai<br>
+            Organization: GV R & S College of Engineering & Technology
+        </address>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 TechPhile.ai. Submitted to GV R & S College of Engineering & Technology.</p>
+    </footer>
+</body>
+</html>
+
+/* Basic Reset and Global Styles */
+* <style>
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    max-width: 960px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header and Navigation */
+header {
+    background: #35424a;
+    color: #ffffff;
+    padding-top: 10px;
+    min-height: 70px;
+    border-bottom: #e8491d 3px solid;
+    text-align: center;
+}
+
+header h1 {
+    display: inline;
+    padding-bottom: 0;
+    margin: 0;
+}
+
+header nav ul {
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background: #2b353b;
+    padding: 10px 0;
+}
+
+header nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+    padding: 10px 15px;
+}
+
+header nav ul li a:hover {
+    background: #e8491d;
+}
+
+/* Main Content Sections */
+section {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #35424a;
+    margin-bottom: 15px;
+}
+
+/* Budget Tracker Page Specific Styles */
+.summary-panel {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.balance-card, .income-expense-card {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+    background: #e9e9e9;
+}
+
+.balance-card h3, .income-expense-card h4 {
+    margin-bottom: 10px;
+}
+
+.balance-card p {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #35424a;
+}
+
+.income-expense-card {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.income, .expense {
+    flex: 1;
+    padding: 10px;
+}
+
+.income p {
+    color: #2ecc71; /* Green for Income */
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.expense p {
+    color: #e74c3c; /* Red for Expense */
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.transaction-form-section .form-group {
+    margin-bottom: 15px;
+}
+
+.transaction-form-section label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.transaction-form-section input, .transaction-form-section select, .transaction-form-section button {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.transaction-form-section button {
+    background: #e8491d;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+}
+
+.transaction-form-section button:hover {
+    background: #ff5e33;
+}
+
+.transaction-history-section ul {
+    list-style: none;
+}
+
+.transaction-history-section li {
+    background: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid;
+}
+
+.transaction-history-section li.income-item {
+    border-left-color: #2ecc71;
+}
+
+.transaction-history-section li.expense-item {
+    border-left-color: #e74c3c;
+}
+
+.transaction-history-section .amount {
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #35424a;
+    color: #ffffff;
+    margin-top: 20px;
+}
+
+/* FAQ Page Styles */
+.faq-item {
+    margin-bottom: 20px;
+}
+
+.faq-item h3 {
+    color: #e8491d;
+    margin-bottom: 5px;
+</style>
